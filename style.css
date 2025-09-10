@@ -1,0 +1,111 @@
+.a {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  margin-top: 10%;
+  margin-bottom: 10%;
+  background-color: black;
+  padding: 40px;
+  border-radius: 40px;
+  border-top: 10px purple solid;
+  border-bottom: 10px purple solid;
+  border-left: 10px blue solid;
+  border-right: 10px blue solid;
+}
+
+.a > div {
+  padding-bottom: 50px;
+  margin-top: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.b {
+  grid-row: span 2;
+  grid-column: span 2;
+  border-radius: 100%;
+  justify-items: center;
+  font-size: 200%;
+  background-color: red;
+  box-shadow: 0px 0px 10px blue;
+  border: 5px black solid;
+}
+
+.c {
+  grid-column: span 8;
+  grid-row: span 2;
+  font-size: 200%;
+  letter-spacing: 75px;
+  background-color: none;
+  box-shadow: 0px 0px 30px blueviolet;
+  border-radius: 10px;
+  border: 5px white solid;
+}
+
+.d {
+  grid-column: span 10;
+  background-color: whitesmoke;
+  box-shadow: 0px 0px 10px white;
+  border-radius: 10px;
+  border: 5px blue solid
+}
+
+.e {
+  grid-column: span 3;
+  grid-row: span 8;
+  background-color: whitesmoke;
+  box-shadow: 0px 0px 10px white;
+  border-radius: 10px;
+  border: 5px blue solid;
+}
+
+.f {
+  grid-column: span 7;
+  grid-row: span 8;
+  background-color: whitesmoke;
+  box-shadow: 0px 0px 10px white;
+  border-radius: 10px;
+  border: 5px blue solid
+}
+
+.g {
+  grid-column: span 8;
+  grid-row: span 2;
+  font-size: 200%;
+  letter-spacing: 75px;
+  background-color: none;
+  box-shadow: 0px 0px 30px blueviolet;
+  border-radius: 10px;
+  border: 5px white solid
+}
+
+.h {
+  grid-row: span 2;
+  grid-column: span 2;
+  border-radius: 100%;
+  justify-items: center;
+  font-size: 200%;
+  background-color: red;
+  box-shadow: 0px 0px 10px blue;
+  border: 5px black solid;
+  
+}
+
+.bb {
+  background-color: white;
+  border-radius: 100px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.cc {
+  color: white;
+  margin-left: 50px;
+  margin-right: 50px;
+  text-decoration-color: red;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-shadow: 0px 0px 8px blue 
+  
+}
